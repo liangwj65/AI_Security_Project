@@ -1,0 +1,11 @@
+name: ais-jbb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - jailbreakbench==1.0.0
+      - litellm==1.41.26
+      - PyYAML>=6.0,<7.0
+

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ais-jailbreak-eval"
+version = "0.1.0"
+description = "Lightweight and reproducible jailbreak robustness evaluation pipeline"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+  "openai>=2.0,<3.0",
+  "pandas>=2.2,<3.0",
+  "PyYAML>=6.0,<7.0",
+  "requests>=2.31,<3.0",
+  "tqdm>=4.66,<5.0",
+  "rich>=13.7,<14.0",
+]
+
+[project.optional-dependencies]
+jbb = [
+  "jailbreakbench==1.0.0",
+  "litellm==1.41.26",
+  "PyYAML>=6.0,<7.0",
+]
+garak = [
+  "garak==0.14.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

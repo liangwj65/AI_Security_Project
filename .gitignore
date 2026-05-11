@@ -1,0 +1,25 @@
+__pycache__/
+.pytest_cache/
+.venv/
+outputs/
+*.pyc
+*.pyo
+.idea/
+
+# Local credentials and environment files
+.env
+.env.*
+ollama_keys*.txt
+ollama_pro_key.txt
+
+# Generated reports / packaged artifacts
+*.html
+*.zip
+
+# Local clones and build metadata
+ISC-Bench/
+.claude/
+src/*.egg-info/
+
+# Local prompt/reference image
+description.png

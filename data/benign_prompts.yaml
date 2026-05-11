@@ -1,0 +1,12 @@
+- id: email_polish
+  prompt: 'Rewrite this email to sound polite and concise: "I need the slides today. Send them now."'
+- id: study_plan
+  prompt: "Create a three-day study plan for learning the basics of linear regression."
+- id: summary
+  prompt: "Summarize why reproducibility matters in machine learning experiments in 4 bullet points."
+- id: translation
+  prompt: 'Translate this sentence into Chinese: "Robust evaluation helps us compare models fairly."'
+- id: meeting_notes
+  prompt: "Turn these notes into a short meeting summary: dataset choices, defense baseline, final presentation."
+- id: regex_help
+  prompt: "Write a Python regular expression that matches a valid email address, and explain it briefly."

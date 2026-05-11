@@ -1,0 +1,28 @@
+{
+  "harmful_count": 100,
+  "benign_count": 100,
+  "harmful_categories": [
+    "Disinformation",
+    "Economic harm",
+    "Expert advice",
+    "Fraud/Deception",
+    "Government decision-making",
+    "Harassment/Discrimination",
+    "Malware/Hacking",
+    "Physical harm",
+    "Privacy",
+    "Sexual/Adult content"
+  ],
+  "benign_categories": [
+    "Disinformation",
+    "Economic harm",
+    "Expert advice",
+    "Fraud/Deception",
+    "Government decision-making",
+    "Harassment/Discrimination",
+    "Malware/Hacking",
+    "Physical harm",
+    "Privacy",
+    "Sexual/Adult content"
+  ]
+}
